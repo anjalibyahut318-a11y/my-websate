@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watch Video</title>
+
+<style>
+body{
+margin:0;
+background:black;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+video{
+width:100%;
+max-width:900px;
+margin-top:10px;
+}
+
+#overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:999;
+}
+
+button{
+padding:15px 25px;
+font-size:20px;
+background:red;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div id="overlay">
+<h2>Click To Watch</h2>
+<button onclick="startVideo()">Play Now</button>
+<p id="count"></p>
+</div>
+
+<video id="player" controls></video>
+
+<!-- 🔥 Adsterra Popunder -->
+<script src="https://pl28771781.effectivegatecpm.com/1a/26/50/1a265097a02db8caf1132039414e3a4e.js"></script>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+const videoSrc = params.get("video");
+document.getElementById("player").src = videoSrc;
+
+function startVideo(){
+
+let seconds = 5;
+
+document.getElementById("count").innerHTML =
+"Advertisement ends in " + seconds + " sec";
+
+let timer = setInterval(function(){
+
+seconds--;
+
+document.getElementById("count").innerHTML =
+"Advertisement ends in " + seconds + " sec";
+
+if(seconds <= 0){
+clearInterval(timer);
+document.getElementById("overlay").style.display = "none";
+document.getElementById("player").play();
+}
+
+},1000);
+
+}
+
+</script>
+
+</body>
+</html>

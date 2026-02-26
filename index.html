@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔥 18+ Romantic Scenes</title>
+
+<style>
+body{
+margin:0;
+background:#111;
+font-family:Arial;
+color:white;
+}
+
+header{
+background:#e50914;
+padding:15px;
+text-align:center;
+font-size:22px;
+font-weight:bold;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+gap:10px;
+padding:10px;
+}
+
+.card{
+background:#222;
+border-radius:8px;
+overflow:hidden;
+position:relative;
+cursor:pointer;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.duration{
+position:absolute;
+bottom:8px;
+right:8px;
+background:rgba(0,0,0,0.8);
+padding:3px 6px;
+font-size:12px;
+border-radius:4px;
+}
+
+.title{
+padding:8px;
+font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>🔥 18+ Romantic Scenes</header>
+
+<div class="gallery" id="gallery"></div>
+
+<!-- 🔥 Bottom Banner Ad -->
+<script>
+  atOptions = {
+    'key' : 'c82b192d304daff71becb62c5832bc60',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/c82b192d304daff71becb62c5832bc60/invoke.js"></script>
+
+<script>
+
+let gallery = document.getElementById("gallery");
+
+for(let i=1;i<=28;i++){
+
+let card = document.createElement("div");
+card.className="card";
+
+card.innerHTML = `
+<a href="player.html?video=videos/video${i}.mp4">
+<img src="thumbnails/thumb${i}.jpg">
+<div class="duration">0${Math.floor(Math.random()*5)+1}:0${Math.floor(Math.random()*9)+1}</div>
+<div class="title">Romantic Scene Part ${i}</div>
+</a>
+`;
+
+gallery.appendChild(card);
+
+}
+
+</script>
+
+</body>
+</html>
